@@ -1,0 +1,7 @@
+site_name: JFScope China Sourcing & Manufacturing Clusters Reference
+site_url: https://jfscope.readthedocs.io/
+site_description: Open importer reference for China manufacturing clusters (240 products / 490 hubs), Alibaba & 1688 supplier verification, and free sourcing calculators by JFScope.
+theme:
+  name: readthedocs
+nav:
+  - Home: index.md
