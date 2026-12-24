@@ -2,7 +2,7 @@
 
 Open reference documentation maintained by [JFScope — Independent China Sourcing Agent](https://jfscope.com/) (based in Yiwu, Zhejiang, with partner consolidation warehouses in Yiwu, Wenzhou, and Ningbo).
 
-- **Pricing model:** No MOQ; US$100 flat fee for orders up to US$3,500, or 3% above US$3,500.
+- **Pricing model:** US$100 for orders of US$1,000–2,000, or 5% above US$2,000.
 - **Buyer-side independence:** Zero supplier commissions, direct factory pricing, and pre-shipment quality control.
 
 ---
